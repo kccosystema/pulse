@@ -150,10 +150,12 @@ if (document.documentElement.classList.contains('desktop')) {
 })();
 
 // ───────── "Fresh on PulsePic": endless row of the newest songs ─────────
+// Switched off for now. Set to true to bring the slider back.
+const SHOW_FRESH = false;
 (async () => {
   const section = document.getElementById('fresh');
   const track = document.getElementById('freshTrack');
-  if (!section || !track) return;
+  if (!SHOW_FRESH || !section || !track) return;
   let songs = [];
   try { songs = (await fetch('/api/recent').then((r) => r.json())).songs || []; } catch {}
   if (!songs.length) return;
