@@ -52,7 +52,7 @@ function head({ title, description, canonical, type = 'article', extra = '' }) {
 <link rel="icon" href="/icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="alternate" type="application/rss+xml" title="PulsePic Blog" href="${SITE}/blog/feed.xml">
-<link rel="stylesheet" href="/blog/blog.css">
+<link rel="stylesheet" href="/blog/blog.css?v=2">
 ${extra}</head>`;
 }
 
